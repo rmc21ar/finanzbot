@@ -27,7 +27,7 @@ try {
 }
 
 // READY
-client.once("clientready", () => {
+client.once("clientReady", () => {
   console.log(`${client.user.tag} ist online!`);
 });
 
@@ -123,4 +123,6 @@ client.on("messageCreate", (message) => {
 });
 
 // LOGIN
+console.log("TOKEN vorhanden:", !!process.env.TOKEN);
+console.log("TOKEN Länge:", process.env.TOKEN?.length);
 client.login(process.env.TOKEN);
